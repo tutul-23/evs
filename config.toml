@@ -13,9 +13,7 @@ reduction_target_pct = 20.0
 
 [qr]
 # Base URL used by scripts/generate_qr.py when encoding QR links.
-# For a permanent always-available QR, deploy to Streamlit Community Cloud and set:
-# BASE_URL = "https://your-app-name.streamlit.app"
-BASE_URL = "http://localhost:8501"
+BASE_URL = "https://evsproto.streamlit.app"
 output_dir = "data/qr"
 
 [database]
