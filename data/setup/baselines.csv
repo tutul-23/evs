@@ -1,0 +1,5 @@
+area_name,point_name,start_date,end_date,total_kg,notes
+BMSIT&M Campus,,2026-09-01,2026-09-30,420.0,Pre-initiative 30-day campus baseline waste audit (14.00 kg/day)
+BMSIT&M Campus,"Canteen (Lab Block, 1st Floor)",2026-09-01,2026-09-30,180.0,Pre-initiative canteen baseline audit (6.00 kg/day)
+BMSIT&M Campus,Hostel,2026-09-01,2026-09-30,135.0,Pre-initiative hostel baseline audit (4.50 kg/day)
+BMSIT&M Campus,Library,2026-09-01,2026-09-30,45.0,Pre-initiative library baseline audit (1.50 kg/day)

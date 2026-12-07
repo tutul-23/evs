@@ -1,0 +1,8 @@
+# TODO: replace with real GPS coordinates for each BMSIT&M campus collection point
+area_name,name,latitude,longitude,is_other,active
+BMSIT&M Campus,"Canteen (Lab Block, 1st Floor)",13.1342,77.5681,0,1
+BMSIT&M Campus,Bike Parking,13.1336,77.5676,0,1
+BMSIT&M Campus,Car Parking,13.1338,77.5672,0,1
+BMSIT&M Campus,Hostel,13.1349,77.5688,0,1
+BMSIT&M Campus,Library,13.1344,77.5679,0,1
+BMSIT&M Campus,Other (enter manually),,,1,1

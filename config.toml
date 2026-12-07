@@ -1,0 +1,26 @@
+# Application configuration for Community Plastic Waste Collection,
+# Reduction & Impact Monitoring System (BMSIT&M, Dept. of CSE).
+
+[project]
+title = "Community Plastic Waste Collection, Reduction & Impact Monitoring System"
+institution = "BMSIT&M, Dept. of CSE"
+area_name = "BMSIT&M Campus"
+sdgs = ["SDG 12: Responsible Consumption and Production", "SDG 14: Life Below Water"]
+
+[impact]
+# Target percentage reduction compared against the baseline daily average.
+reduction_target_pct = 20.0
+
+[qr]
+# Base URL used by scripts/generate_qr.py when encoding QR links.
+# For a permanent always-available QR, deploy to Streamlit Community Cloud and set:
+# BASE_URL = "https://your-app-name.streamlit.app"
+BASE_URL = "http://localhost:8501"
+output_dir = "data/qr"
+
+[database]
+path = "data/plastic_monitor.db"
+
+[uploads]
+dir = "data/uploads"
+max_mb = 10

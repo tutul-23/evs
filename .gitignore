@@ -1,0 +1,23 @@
+# SQLite database files
+data/*.db
+data/*.db-journal
+data/*.db-wal
+
+# Generated QR outputs & uploaded waste photos
+data/qr/
+data/uploads/
+
+# Python caches & testing
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments & OS files
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
